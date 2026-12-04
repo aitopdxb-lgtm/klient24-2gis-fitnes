@@ -31,3 +31,11 @@
 
 Canonical: https://klient24.online/2gis-dlya-fitnes.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-2gis-fotostudii](https://github.com/aitopdxb-lgtm/klient24-2gis-fotostudii) — гайд из базы Клиент24 (CORE-30)
+- [klient24-2gis-kafe](https://github.com/aitopdxb-lgtm/klient24-2gis-kafe) — гайд из базы Клиент24 (CORE-30)
+- [klient24-2gis-kofejni](https://github.com/aitopdxb-lgtm/klient24-2gis-kofejni) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
